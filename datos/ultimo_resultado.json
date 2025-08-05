@@ -1,0 +1,3301 @@
+{
+  "resultado_optimizacion": {
+    "fitness_score": 112.44523010847153,
+    "es_solucion_valida": true,
+    "tiempo_ejecucion_segundos": 36.117802,
+    "generaciones_ejecutadas": 184
+  },
+  "metricas_detalladas": {
+    "compatibilidad_tecnica": 0.7796292510819107,
+    "eficiencia_alta_prioridad": 0.8374327640388046,
+    "balance_carga": 0.9965024096677967,
+    "cobertura_actividades": 1.0,
+    "anti_fragmentacion": 2.1333333333333333,
+    "desviacion_estandar": 0.0034975903322032745,
+    "deficit_horas_total": 0,
+    "umbral_minimo_horas": 2.0,
+    "max_actividades_por_dev": 3,
+    "max_desarrolladores_por_act": 3,
+    "horas_promedio_minimo": 4.0
+  },
+  "asignaciones_por_desarrollador": [
+    {
+      "desarrollador": {
+        "id": "DEV001",
+        "nombre": "Ana García López",
+        "nivel_experiencia": 5,
+        "horas_disponibles": 40,
+        "carga_actual": 8
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT001",
+          "actividad_nombre": "API Core del Sistema",
+          "horas_semanales": 12.46040857039906,
+          "compatibilidad": 0.8,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 5.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "Django",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 5.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 4.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Redis",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0.875
+          }
+        },
+        {
+          "actividad_id": "ACT002",
+          "actividad_nombre": "Dashboard Principal React",
+          "horas_semanales": 6.810286398836272,
+          "compatibilidad": 0.2,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "React",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 5.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "TypeScript",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "CSS",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              },
+              {
+                "tecnologia": "Redux",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0.7
+          }
+        },
+        {
+          "actividad_id": "ACT008",
+          "actividad_nombre": "Base de Datos Analytics",
+          "horas_semanales": 8.405708226879874,
+          "compatibilidad": 0.6666666666666666,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 5.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 3.0,
+                "score": 1.0
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "SQL",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              }
+            ],
+            "score_promedio": 0.9
+          }
+        }
+      ],
+      "numero_actividades": 3,
+      "total_asignado": 27.676403196115206,
+      "utilizacion": 86.48875998786002
+    },
+    {
+      "desarrollador": {
+        "id": "DEV002",
+        "nombre": "Carlos Martínez Silva",
+        "nivel_experiencia": 5,
+        "horas_disponibles": 40,
+        "carga_actual": 10
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT002",
+          "actividad_nombre": "Dashboard Principal React",
+          "horas_semanales": 15.838893507649274,
+          "compatibilidad": 1.0,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "React",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 5.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "TypeScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 4.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 4.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "CSS",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Redux",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.9
+          }
+        },
+        {
+          "actividad_id": "ACT004",
+          "actividad_nombre": "Microservicio de Pagos",
+          "horas_semanales": 10.051904527289885,
+          "compatibilidad": 0.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "Flask",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              },
+              {
+                "tecnologia": "Redis",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0
+          }
+        }
+      ],
+      "numero_actividades": 2,
+      "total_asignado": 25.89079803493916,
+      "utilizacion": 86.30266011646387
+    },
+    {
+      "desarrollador": {
+        "id": "DEV003",
+        "nombre": "María Rodríguez Cruz",
+        "nivel_experiencia": 4,
+        "horas_disponibles": 35,
+        "carga_actual": 5
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT003",
+          "actividad_nombre": "Sistema de Autenticación",
+          "horas_semanales": 8.587241866898214,
+          "compatibilidad": 1.0,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Java",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 5.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "Spring",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 5.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "MySQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 4.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.8500000000000001
+          }
+        },
+        {
+          "actividad_id": "ACT006",
+          "actividad_nombre": "API Gateway",
+          "horas_semanales": 8.208492161077105,
+          "compatibilidad": 1.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Java",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 4.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "Spring",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 4.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Kubernetes",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 3.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.8
+          }
+        },
+        {
+          "actividad_id": "ACT012",
+          "actividad_nombre": "Automatización DevOps",
+          "horas_semanales": 9.004396391890737,
+          "compatibilidad": 0.6,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 5.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Kubernetes",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 4.0,
+                "score": 0.7
+              },
+              {
+                "tecnologia": "Jenkins",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 4.0,
+                "score": 0.6
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "AWS",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              },
+              {
+                "tecnologia": "Terraform",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0.7000000000000001
+          }
+        }
+      ],
+      "numero_actividades": 3,
+      "total_asignado": 25.800130419866058,
+      "utilizacion": 86.00043473288686
+    },
+    {
+      "desarrollador": {
+        "id": "DEV004",
+        "nombre": "Luis Torres Vargas",
+        "nivel_experiencia": 3,
+        "horas_disponibles": 40,
+        "carga_actual": 0
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT001",
+          "actividad_nombre": "API Core del Sistema",
+          "horas_semanales": 2.5593862896446318,
+          "compatibilidad": 0.6,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 5.0,
+                "score": 0.7
+              },
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 4.0,
+                "score": 0.6
+              },
+              {
+                "tecnologia": "Redis",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 3.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Django",
+                "nivel_requerido": 0,
+                "importancia": 5.0
+              },
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0.6666666666666666
+          }
+        },
+        {
+          "actividad_id": "ACT007",
+          "actividad_nombre": "Sistema de Notificaciones",
+          "horas_semanales": 15.893371689274336,
+          "compatibilidad": 1.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 3.0,
+                "score": 0.7
+              },
+              {
+                "tecnologia": "Flask",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Redis",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 4.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.7333333333333334
+          }
+        },
+        {
+          "actividad_id": "ACT008",
+          "actividad_nombre": "Base de Datos Analytics",
+          "horas_semanales": 15.967931103583517,
+          "compatibilidad": 0.6666666666666666,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 5.0,
+                "score": 0.6
+              },
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 3.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "SQL",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              }
+            ],
+            "score_promedio": 0.6499999999999999
+          }
+        }
+      ],
+      "numero_actividades": 3,
+      "total_asignado": 34.420689082502484,
+      "utilizacion": 86.0517227062562
+    },
+    {
+      "desarrollador": {
+        "id": "DEV005",
+        "nombre": "Elena Jiménez Vega",
+        "nivel_experiencia": 3,
+        "horas_disponibles": 38,
+        "carga_actual": 3
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT005",
+          "actividad_nombre": "Portal de Administración",
+          "horas_semanales": 9.579273786439462,
+          "compatibilidad": 1.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "React",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 4.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 4.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "CSS",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 3.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "HTML",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 3.0,
+                "score": 1.0
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.95
+          }
+        },
+        {
+          "actividad_id": "ACT009",
+          "actividad_nombre": "Optimización UI/UX",
+          "horas_semanales": 10.31873702454289,
+          "compatibilidad": 1.0,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "CSS",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 5.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "HTML",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 4.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 3.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "Figma",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 3.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.8999999999999999
+          }
+        },
+        {
+          "actividad_id": "ACT013",
+          "actividad_nombre": "Bug Fixes Frontend",
+          "horas_semanales": 10.344579553738601,
+          "compatibilidad": 1.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "React",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 3.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 3.0,
+                "score": 0.9
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.9
+          }
+        }
+      ],
+      "numero_actividades": 3,
+      "total_asignado": 30.242590364720954,
+      "utilizacion": 86.40740104205987
+    },
+    {
+      "desarrollador": {
+        "id": "DEV006",
+        "nombre": "Roberto Sánchez Morales",
+        "nivel_experiencia": 3,
+        "horas_disponibles": 40,
+        "carga_actual": 0
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT003",
+          "actividad_nombre": "Sistema de Autenticación",
+          "horas_semanales": 11.456149371202494,
+          "compatibilidad": 0.75,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Java",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 5.0,
+                "score": 0.7
+              },
+              {
+                "tecnologia": "Spring",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 5.0,
+                "score": 0.6
+              },
+              {
+                "tecnologia": "MySQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 4.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0.6666666666666666
+          }
+        },
+        {
+          "actividad_id": "ACT004",
+          "actividad_nombre": "Microservicio de Pagos",
+          "horas_semanales": 11.02642859401039,
+          "compatibilidad": 0.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "Flask",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              },
+              {
+                "tecnologia": "Redis",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0
+          }
+        },
+        {
+          "actividad_id": "ACT006",
+          "actividad_nombre": "API Gateway",
+          "horas_semanales": 11.980378996426484,
+          "compatibilidad": 0.5,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Java",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 4.0,
+                "score": 0.7
+              },
+              {
+                "tecnologia": "Spring",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 4.0,
+                "score": 0.6
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              },
+              {
+                "tecnologia": "Kubernetes",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0.6499999999999999
+          }
+        }
+      ],
+      "numero_actividades": 3,
+      "total_asignado": 34.462956961639364,
+      "utilizacion": 86.1573924040984
+    },
+    {
+      "desarrollador": {
+        "id": "DEV007",
+        "nombre": "Sofia Hernández Castro",
+        "nivel_experiencia": 2,
+        "horas_disponibles": 40,
+        "carga_actual": 0
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT005",
+          "actividad_nombre": "Portal de Administración",
+          "horas_semanales": 12.32160136029725,
+          "compatibilidad": 0.75,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.5,
+                "importancia": 4.0,
+                "score": 0.5
+              },
+              {
+                "tecnologia": "CSS",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 3.0,
+                "score": 0.6
+              },
+              {
+                "tecnologia": "HTML",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 3.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "React",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              }
+            ],
+            "score_promedio": 0.6
+          }
+        },
+        {
+          "actividad_id": "ACT007",
+          "actividad_nombre": "Sistema de Notificaciones",
+          "horas_semanales": 9.85711551749733,
+          "compatibilidad": 0.3333333333333333,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.5,
+                "importancia": 3.0,
+                "score": 0.5
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Flask",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              },
+              {
+                "tecnologia": "Redis",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              }
+            ],
+            "score_promedio": 0.5
+          }
+        },
+        {
+          "actividad_id": "ACT011",
+          "actividad_nombre": "Refactoring Código Legacy",
+          "horas_semanales": 12.46917121629299,
+          "compatibilidad": 1.0,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.5,
+                "importancia": 4.0,
+                "score": 0.5
+              },
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.5,
+                "importancia": 3.0,
+                "score": 0.5
+              },
+              {
+                "tecnologia": "Git",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 3.0,
+                "score": 0.6
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.5333333333333333
+          }
+        }
+      ],
+      "numero_actividades": 3,
+      "total_asignado": 34.64788809408757,
+      "utilizacion": 86.61972023521892
+    },
+    {
+      "desarrollador": {
+        "id": "DEV008",
+        "nombre": "Diego Ramírez Vega",
+        "nivel_experiencia": 2,
+        "horas_disponibles": 40,
+        "carga_actual": 5
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT010",
+          "actividad_nombre": "Documentación Técnica",
+          "horas_semanales": 10.201154788756739,
+          "compatibilidad": 1.0,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Git",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 3.0,
+                "score": 0.6
+              },
+              {
+                "tecnologia": "HTML",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 2.0,
+                "score": 0.8
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.7
+          }
+        },
+        {
+          "actividad_id": "ACT015",
+          "actividad_nombre": "Testing E2E",
+          "horas_semanales": 20.0,
+          "compatibilidad": 1.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 4.0,
+                "score": 0.6
+              },
+              {
+                "tecnologia": "Node.js",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.0,
+                "importancia": 3.0,
+                "score": 0.4
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.5
+          }
+        }
+      ],
+      "numero_actividades": 2,
+      "total_asignado": 30.20115478875674,
+      "utilizacion": 86.2890136821621
+    },
+    {
+      "desarrollador": {
+        "id": "DEV009",
+        "nombre": "Camila López Torres",
+        "nivel_experiencia": 1,
+        "horas_disponibles": 35,
+        "carga_actual": 0
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT009",
+          "actividad_nombre": "Optimización UI/UX",
+          "horas_semanales": 10.573412057805703,
+          "compatibilidad": 0.75,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "CSS",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.0,
+                "importancia": 5.0,
+                "score": 0.6
+              },
+              {
+                "tecnologia": "HTML",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 4.0,
+                "score": 0.7
+              },
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.0,
+                "importancia": 3.0,
+                "score": 0.4
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Figma",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0.5666666666666665
+          }
+        },
+        {
+          "actividad_id": "ACT010",
+          "actividad_nombre": "Documentación Técnica",
+          "horas_semanales": 11.944791980774745,
+          "compatibilidad": 1.0,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Git",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.5,
+                "importancia": 3.0,
+                "score": 0.5
+              },
+              {
+                "tecnologia": "HTML",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 2.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.6
+          }
+        },
+        {
+          "actividad_id": "ACT011",
+          "actividad_nombre": "Refactoring Código Legacy",
+          "horas_semanales": 7.737444993989904,
+          "compatibilidad": 1.0,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.0,
+                "importancia": 4.0,
+                "score": 0.4
+              },
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 1.5,
+                "importancia": 3.0,
+                "score": 0.3
+              },
+              {
+                "tecnologia": "Git",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 2.5,
+                "importancia": 3.0,
+                "score": 0.5
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.39999999999999997
+          }
+        }
+      ],
+      "numero_actividades": 3,
+      "total_asignado": 30.255649032570354,
+      "utilizacion": 86.44471152162959
+    },
+    {
+      "desarrollador": {
+        "id": "DEV010",
+        "nombre": "Fernando Ruiz Delgado",
+        "nivel_experiencia": 4,
+        "horas_disponibles": 40,
+        "carga_actual": 15
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT001",
+          "actividad_nombre": "API Core del Sistema",
+          "horas_semanales": 5.8234265516352535,
+          "compatibilidad": 0.2,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 3.0,
+                "score": 1.0
+              }
+            ],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "Python",
+                "nivel_requerido": 0,
+                "importancia": 5.0
+              },
+              {
+                "tecnologia": "Django",
+                "nivel_requerido": 0,
+                "importancia": 5.0
+              },
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "Redis",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 1.0
+          }
+        },
+        {
+          "actividad_id": "ACT012",
+          "actividad_nombre": "Automatización DevOps",
+          "horas_semanales": 15.846427919957305,
+          "compatibilidad": 1.0,
+          "prioridad": 3,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "Docker",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 5.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "Kubernetes",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 4.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "Jenkins",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 4.0,
+                "score": 0.9
+              },
+              {
+                "tecnologia": "AWS",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "Terraform",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 3.5,
+                "importancia": 3.0,
+                "score": 0.7
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.86
+          }
+        }
+      ],
+      "numero_actividades": 2,
+      "total_asignado": 21.669854471592558,
+      "utilizacion": 86.67941788637023
+    },
+    {
+      "desarrollador": {
+        "id": "DEV011",
+        "nombre": "Patricia Guerrero Soto",
+        "nivel_experiencia": 4,
+        "horas_disponibles": 30,
+        "carga_actual": 10
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT014",
+          "actividad_nombre": "Configuración Inicial DB",
+          "horas_semanales": 17.19145213458339,
+          "compatibilidad": 1.0,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 5.0,
+                "importancia": 4.0,
+                "score": 1.0
+              },
+              {
+                "tecnologia": "MySQL",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.5,
+                "importancia": 3.0,
+                "score": 0.9
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.95
+          }
+        }
+      ],
+      "numero_actividades": 1,
+      "total_asignado": 17.19145213458339,
+      "utilizacion": 85.95726067291695
+    },
+    {
+      "desarrollador": {
+        "id": "DEV012",
+        "nombre": "Andrés Molina Pérez",
+        "nivel_experiencia": 3,
+        "horas_disponibles": 20,
+        "carga_actual": 0
+      },
+      "actividades": [
+        {
+          "actividad_id": "ACT013",
+          "actividad_nombre": "Bug Fixes Frontend",
+          "horas_semanales": 12.026193267684183,
+          "compatibilidad": 1.0,
+          "prioridad": 2,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [
+              {
+                "tecnologia": "React",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              },
+              {
+                "tecnologia": "JavaScript",
+                "nivel_requerido": 0,
+                "nivel_desarrollador": 4.0,
+                "importancia": 3.0,
+                "score": 0.8
+              }
+            ],
+            "tecnologias_faltantes": [],
+            "score_promedio": 0.8
+          }
+        },
+        {
+          "actividad_id": "ACT014",
+          "actividad_nombre": "Configuración Inicial DB",
+          "horas_semanales": 5.041286808237191,
+          "compatibilidad": 0.0,
+          "prioridad": 1,
+          "tecnologias_match": {
+            "tecnologias_cubiertas": [],
+            "tecnologias_faltantes": [
+              {
+                "tecnologia": "PostgreSQL",
+                "nivel_requerido": 0,
+                "importancia": 4.0
+              },
+              {
+                "tecnologia": "MySQL",
+                "nivel_requerido": 0,
+                "importancia": 3.0
+              }
+            ],
+            "score_promedio": 0
+          }
+        }
+      ],
+      "numero_actividades": 2,
+      "total_asignado": 17.067480075921374,
+      "utilizacion": 85.33740037960686
+    }
+  ],
+  "cobertura_por_actividad": [
+    {
+      "actividad": {
+        "id": "ACT001",
+        "nombre": "API Core del Sistema",
+        "prioridad": 1,
+        "duracion_semanas": 16,
+        "horas_totales_estimadas": 320
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 20.843221411678947,
+      "cobertura_porcentaje": 104.21610705839473,
+      "deficit_superavit": 0.8432214116789467,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV001",
+          "desarrollador_nombre": "Ana García López",
+          "horas_asignadas": 12.46040857039906,
+          "compatibilidad": 0.8,
+          "nivel_experiencia": 5
+        },
+        {
+          "desarrollador_id": "DEV004",
+          "desarrollador_nombre": "Luis Torres Vargas",
+          "horas_asignadas": 2.5593862896446318,
+          "compatibilidad": 0.6,
+          "nivel_experiencia": 3
+        },
+        {
+          "desarrollador_id": "DEV010",
+          "desarrollador_nombre": "Fernando Ruiz Delgado",
+          "horas_asignadas": 5.8234265516352535,
+          "compatibilidad": 0.2,
+          "nivel_experiencia": 4
+        }
+      ],
+      "promedio_compatibilidad": 0.5333333333333333
+    },
+    {
+      "actividad": {
+        "id": "ACT002",
+        "nombre": "Dashboard Principal React",
+        "prioridad": 1,
+        "duracion_semanas": 14,
+        "horas_totales_estimadas": 280
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 22.649179906485546,
+      "cobertura_porcentaje": 113.24589953242774,
+      "deficit_superavit": 2.6491799064855464,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV001",
+          "desarrollador_nombre": "Ana García López",
+          "horas_asignadas": 6.810286398836272,
+          "compatibilidad": 0.2,
+          "nivel_experiencia": 5
+        },
+        {
+          "desarrollador_id": "DEV002",
+          "desarrollador_nombre": "Carlos Martínez Silva",
+          "horas_asignadas": 15.838893507649274,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 5
+        }
+      ],
+      "promedio_compatibilidad": 0.6
+    },
+    {
+      "actividad": {
+        "id": "ACT003",
+        "nombre": "Sistema de Autenticación",
+        "prioridad": 1,
+        "duracion_semanas": 10,
+        "horas_totales_estimadas": 200
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 20.04339123810071,
+      "cobertura_porcentaje": 100.21695619050355,
+      "deficit_superavit": 0.04339123810071044,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV003",
+          "desarrollador_nombre": "María Rodríguez Cruz",
+          "horas_asignadas": 8.587241866898214,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 4
+        },
+        {
+          "desarrollador_id": "DEV006",
+          "desarrollador_nombre": "Roberto Sánchez Morales",
+          "horas_asignadas": 11.456149371202494,
+          "compatibilidad": 0.75,
+          "nivel_experiencia": 3
+        }
+      ],
+      "promedio_compatibilidad": 0.875
+    },
+    {
+      "actividad": {
+        "id": "ACT004",
+        "nombre": "Microservicio de Pagos",
+        "prioridad": 2,
+        "duracion_semanas": 9,
+        "horas_totales_estimadas": 180
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 21.078333121300275,
+      "cobertura_porcentaje": 105.39166560650138,
+      "deficit_superavit": 1.0783331213002754,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV002",
+          "desarrollador_nombre": "Carlos Martínez Silva",
+          "horas_asignadas": 10.051904527289885,
+          "compatibilidad": 0.0,
+          "nivel_experiencia": 5
+        },
+        {
+          "desarrollador_id": "DEV006",
+          "desarrollador_nombre": "Roberto Sánchez Morales",
+          "horas_asignadas": 11.02642859401039,
+          "compatibilidad": 0.0,
+          "nivel_experiencia": 3
+        }
+      ],
+      "promedio_compatibilidad": 0.0
+    },
+    {
+      "actividad": {
+        "id": "ACT005",
+        "nombre": "Portal de Administración",
+        "prioridad": 2,
+        "duracion_semanas": 8,
+        "horas_totales_estimadas": 160
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 21.90087514673671,
+      "cobertura_porcentaje": 109.50437573368355,
+      "deficit_superavit": 1.900875146736709,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV005",
+          "desarrollador_nombre": "Elena Jiménez Vega",
+          "horas_asignadas": 9.579273786439462,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 3
+        },
+        {
+          "desarrollador_id": "DEV007",
+          "desarrollador_nombre": "Sofia Hernández Castro",
+          "horas_asignadas": 12.32160136029725,
+          "compatibilidad": 0.75,
+          "nivel_experiencia": 2
+        }
+      ],
+      "promedio_compatibilidad": 0.875
+    },
+    {
+      "actividad": {
+        "id": "ACT006",
+        "nombre": "API Gateway",
+        "prioridad": 2,
+        "duracion_semanas": 7,
+        "horas_totales_estimadas": 140
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 20.18887115750359,
+      "cobertura_porcentaje": 100.94435578751795,
+      "deficit_superavit": 0.1888711575035913,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV003",
+          "desarrollador_nombre": "María Rodríguez Cruz",
+          "horas_asignadas": 8.208492161077105,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 4
+        },
+        {
+          "desarrollador_id": "DEV006",
+          "desarrollador_nombre": "Roberto Sánchez Morales",
+          "horas_asignadas": 11.980378996426484,
+          "compatibilidad": 0.5,
+          "nivel_experiencia": 3
+        }
+      ],
+      "promedio_compatibilidad": 0.75
+    },
+    {
+      "actividad": {
+        "id": "ACT007",
+        "nombre": "Sistema de Notificaciones",
+        "prioridad": 2,
+        "duracion_semanas": 6,
+        "horas_totales_estimadas": 120
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 25.750487206771666,
+      "cobertura_porcentaje": 128.75243603385832,
+      "deficit_superavit": 5.750487206771666,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV004",
+          "desarrollador_nombre": "Luis Torres Vargas",
+          "horas_asignadas": 15.893371689274336,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 3
+        },
+        {
+          "desarrollador_id": "DEV007",
+          "desarrollador_nombre": "Sofia Hernández Castro",
+          "horas_asignadas": 9.85711551749733,
+          "compatibilidad": 0.3333333333333333,
+          "nivel_experiencia": 2
+        }
+      ],
+      "promedio_compatibilidad": 0.6666666666666666
+    },
+    {
+      "actividad": {
+        "id": "ACT008",
+        "nombre": "Base de Datos Analytics",
+        "prioridad": 2,
+        "duracion_semanas": 5,
+        "horas_totales_estimadas": 100
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 24.37363933046339,
+      "cobertura_porcentaje": 121.86819665231697,
+      "deficit_superavit": 4.373639330463391,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV001",
+          "desarrollador_nombre": "Ana García López",
+          "horas_asignadas": 8.405708226879874,
+          "compatibilidad": 0.6666666666666666,
+          "nivel_experiencia": 5
+        },
+        {
+          "desarrollador_id": "DEV004",
+          "desarrollador_nombre": "Luis Torres Vargas",
+          "horas_asignadas": 15.967931103583517,
+          "compatibilidad": 0.6666666666666666,
+          "nivel_experiencia": 3
+        }
+      ],
+      "promedio_compatibilidad": 0.6666666666666666
+    },
+    {
+      "actividad": {
+        "id": "ACT009",
+        "nombre": "Optimización UI/UX",
+        "prioridad": 3,
+        "duracion_semanas": 6,
+        "horas_totales_estimadas": 120
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 20.892149082348595,
+      "cobertura_porcentaje": 104.46074541174298,
+      "deficit_superavit": 0.8921490823485954,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV005",
+          "desarrollador_nombre": "Elena Jiménez Vega",
+          "horas_asignadas": 10.31873702454289,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 3
+        },
+        {
+          "desarrollador_id": "DEV009",
+          "desarrollador_nombre": "Camila López Torres",
+          "horas_asignadas": 10.573412057805703,
+          "compatibilidad": 0.75,
+          "nivel_experiencia": 1
+        }
+      ],
+      "promedio_compatibilidad": 0.875
+    },
+    {
+      "actividad": {
+        "id": "ACT010",
+        "nombre": "Documentación Técnica",
+        "prioridad": 3,
+        "duracion_semanas": 4,
+        "horas_totales_estimadas": 80
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 22.145946769531484,
+      "cobertura_porcentaje": 110.72973384765743,
+      "deficit_superavit": 2.145946769531484,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV008",
+          "desarrollador_nombre": "Diego Ramírez Vega",
+          "horas_asignadas": 10.201154788756739,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 2
+        },
+        {
+          "desarrollador_id": "DEV009",
+          "desarrollador_nombre": "Camila López Torres",
+          "horas_asignadas": 11.944791980774745,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 1
+        }
+      ],
+      "promedio_compatibilidad": 1.0
+    },
+    {
+      "actividad": {
+        "id": "ACT011",
+        "nombre": "Refactoring Código Legacy",
+        "prioridad": 3,
+        "duracion_semanas": 5,
+        "horas_totales_estimadas": 100
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 20.206616210282895,
+      "cobertura_porcentaje": 101.03308105141448,
+      "deficit_superavit": 0.20661621028289545,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV007",
+          "desarrollador_nombre": "Sofia Hernández Castro",
+          "horas_asignadas": 12.46917121629299,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 2
+        },
+        {
+          "desarrollador_id": "DEV009",
+          "desarrollador_nombre": "Camila López Torres",
+          "horas_asignadas": 7.737444993989904,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 1
+        }
+      ],
+      "promedio_compatibilidad": 1.0
+    },
+    {
+      "actividad": {
+        "id": "ACT012",
+        "nombre": "Automatización DevOps",
+        "prioridad": 3,
+        "duracion_semanas": 8,
+        "horas_totales_estimadas": 160
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 24.850824311848044,
+      "cobertura_porcentaje": 124.25412155924023,
+      "deficit_superavit": 4.850824311848044,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV003",
+          "desarrollador_nombre": "María Rodríguez Cruz",
+          "horas_asignadas": 9.004396391890737,
+          "compatibilidad": 0.6,
+          "nivel_experiencia": 4
+        },
+        {
+          "desarrollador_id": "DEV010",
+          "desarrollador_nombre": "Fernando Ruiz Delgado",
+          "horas_asignadas": 15.846427919957305,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 4
+        }
+      ],
+      "promedio_compatibilidad": 0.8
+    },
+    {
+      "actividad": {
+        "id": "ACT013",
+        "nombre": "Bug Fixes Frontend",
+        "prioridad": 2,
+        "duracion_semanas": 2,
+        "horas_totales_estimadas": 40
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 22.370772821422783,
+      "cobertura_porcentaje": 111.8538641071139,
+      "deficit_superavit": 2.370772821422783,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV005",
+          "desarrollador_nombre": "Elena Jiménez Vega",
+          "horas_asignadas": 10.344579553738601,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 3
+        },
+        {
+          "desarrollador_id": "DEV012",
+          "desarrollador_nombre": "Andrés Molina Pérez",
+          "horas_asignadas": 12.026193267684183,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 3
+        }
+      ],
+      "promedio_compatibilidad": 1.0
+    },
+    {
+      "actividad": {
+        "id": "ACT014",
+        "nombre": "Configuración Inicial DB",
+        "prioridad": 1,
+        "duracion_semanas": 3,
+        "horas_totales_estimadas": 60
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 22.232738942820582,
+      "cobertura_porcentaje": 111.1636947141029,
+      "deficit_superavit": 2.232738942820582,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV011",
+          "desarrollador_nombre": "Patricia Guerrero Soto",
+          "horas_asignadas": 17.19145213458339,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 4
+        },
+        {
+          "desarrollador_id": "DEV012",
+          "desarrollador_nombre": "Andrés Molina Pérez",
+          "horas_asignadas": 5.041286808237191,
+          "compatibilidad": 0.0,
+          "nivel_experiencia": 3
+        }
+      ],
+      "promedio_compatibilidad": 0.5
+    },
+    {
+      "actividad": {
+        "id": "ACT015",
+        "nombre": "Testing E2E",
+        "prioridad": 2,
+        "duracion_semanas": 4,
+        "horas_totales_estimadas": 80
+      },
+      "horas_semanales_requeridas": 20.0,
+      "horas_semanales_asignadas": 20.0,
+      "cobertura_porcentaje": 100.0,
+      "deficit_superavit": 0.0,
+      "estado": "cubierta",
+      "desarrolladores_asignados": [
+        {
+          "desarrollador_id": "DEV008",
+          "desarrollador_nombre": "Diego Ramírez Vega",
+          "horas_asignadas": 20.0,
+          "compatibilidad": 1.0,
+          "nivel_experiencia": 2
+        }
+      ],
+      "promedio_compatibilidad": 1.0
+    }
+  ],
+  "mejores_soluciones": [
+    {
+      "posicion": 1,
+      "fitness_score": 112.44523010847153,
+      "matriz_asignacion": [
+        [
+          12.46040857039906,
+          6.810286398836272,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          8.405708226879874,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          15.838893507649274,
+          0.0,
+          10.051904527289885,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.587241866898214,
+          0.0,
+          0.0,
+          8.208492161077105,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.004396391890737,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.5593862896446318,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          15.893371689274336,
+          15.967931103583517,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.579273786439462,
+          0.0,
+          0.0,
+          0.0,
+          10.31873702454289,
+          0.0,
+          0.0,
+          0.0,
+          10.344579553738601,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          11.456149371202494,
+          11.02642859401039,
+          0.0,
+          11.980378996426484,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.32160136029725,
+          0.0,
+          9.85711551749733,
+          0.0,
+          0.0,
+          0.0,
+          12.46917121629299,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          10.201154788756739,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          20.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          10.573412057805703,
+          11.944791980774745,
+          7.737444993989904,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.8234265516352535,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          15.846427919957305,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          17.19145213458339,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.026193267684183,
+          5.041286808237191,
+          0.0
+        ]
+      ],
+      "es_solucion_actual": true,
+      "generacion_encontrada": 153,
+      "metricas_resumen": {
+        "total_asignaciones": 30,
+        "promedio_utilizacion": 86.2279912806275,
+        "actividades_completamente_cubiertas": 15
+      },
+      "asignaciones_desarrolladores": [
+        {
+          "desarrollador": "Ana García López",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 12.46040857039906
+            },
+            {
+              "actividad": "Dashboard Principal React",
+              "horas": 6.810286398836272
+            },
+            {
+              "actividad": "Base de Datos Analytics",
+              "horas": 8.405708226879874
+            }
+          ],
+          "total_horas": 27.676403196115206,
+          "numero_actividades": 3,
+          "utilizacion": 86.48875998786002
+        },
+        {
+          "desarrollador": "Carlos Martínez Silva",
+          "actividades": [
+            {
+              "actividad": "Dashboard Principal React",
+              "horas": 15.838893507649274
+            },
+            {
+              "actividad": "Microservicio de Pagos",
+              "horas": 10.051904527289885
+            }
+          ],
+          "total_horas": 25.89079803493916,
+          "numero_actividades": 2,
+          "utilizacion": 86.30266011646387
+        },
+        {
+          "desarrollador": "María Rodríguez Cruz",
+          "actividades": [
+            {
+              "actividad": "Sistema de Autenticación",
+              "horas": 8.587241866898214
+            },
+            {
+              "actividad": "API Gateway",
+              "horas": 8.208492161077105
+            },
+            {
+              "actividad": "Automatización DevOps",
+              "horas": 9.004396391890737
+            }
+          ],
+          "total_horas": 25.800130419866058,
+          "numero_actividades": 3,
+          "utilizacion": 86.00043473288686
+        },
+        {
+          "desarrollador": "Luis Torres Vargas",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 2.5593862896446318
+            },
+            {
+              "actividad": "Sistema de Notificaciones",
+              "horas": 15.893371689274336
+            },
+            {
+              "actividad": "Base de Datos Analytics",
+              "horas": 15.967931103583517
+            }
+          ],
+          "total_horas": 34.420689082502484,
+          "numero_actividades": 3,
+          "utilizacion": 86.0517227062562
+        },
+        {
+          "desarrollador": "Elena Jiménez Vega",
+          "actividades": [
+            {
+              "actividad": "Portal de Administración",
+              "horas": 9.579273786439462
+            },
+            {
+              "actividad": "Optimización UI/UX",
+              "horas": 10.31873702454289
+            },
+            {
+              "actividad": "Bug Fixes Frontend",
+              "horas": 10.344579553738601
+            }
+          ],
+          "total_horas": 30.242590364720954,
+          "numero_actividades": 3,
+          "utilizacion": 86.40740104205987
+        },
+        {
+          "desarrollador": "Roberto Sánchez Morales",
+          "actividades": [
+            {
+              "actividad": "Sistema de Autenticación",
+              "horas": 11.456149371202494
+            },
+            {
+              "actividad": "Microservicio de Pagos",
+              "horas": 11.02642859401039
+            },
+            {
+              "actividad": "API Gateway",
+              "horas": 11.980378996426484
+            }
+          ],
+          "total_horas": 34.462956961639364,
+          "numero_actividades": 3,
+          "utilizacion": 86.1573924040984
+        },
+        {
+          "desarrollador": "Sofia Hernández Castro",
+          "actividades": [
+            {
+              "actividad": "Portal de Administración",
+              "horas": 12.32160136029725
+            },
+            {
+              "actividad": "Sistema de Notificaciones",
+              "horas": 9.85711551749733
+            },
+            {
+              "actividad": "Refactoring Código Legacy",
+              "horas": 12.46917121629299
+            }
+          ],
+          "total_horas": 34.64788809408757,
+          "numero_actividades": 3,
+          "utilizacion": 86.61972023521892
+        },
+        {
+          "desarrollador": "Diego Ramírez Vega",
+          "actividades": [
+            {
+              "actividad": "Documentación Técnica",
+              "horas": 10.201154788756739
+            },
+            {
+              "actividad": "Testing E2E",
+              "horas": 20.0
+            }
+          ],
+          "total_horas": 30.20115478875674,
+          "numero_actividades": 2,
+          "utilizacion": 86.2890136821621
+        },
+        {
+          "desarrollador": "Camila López Torres",
+          "actividades": [
+            {
+              "actividad": "Optimización UI/UX",
+              "horas": 10.573412057805703
+            },
+            {
+              "actividad": "Documentación Técnica",
+              "horas": 11.944791980774745
+            },
+            {
+              "actividad": "Refactoring Código Legacy",
+              "horas": 7.737444993989904
+            }
+          ],
+          "total_horas": 30.255649032570354,
+          "numero_actividades": 3,
+          "utilizacion": 86.44471152162959
+        },
+        {
+          "desarrollador": "Fernando Ruiz Delgado",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 5.8234265516352535
+            },
+            {
+              "actividad": "Automatización DevOps",
+              "horas": 15.846427919957305
+            }
+          ],
+          "total_horas": 21.669854471592558,
+          "numero_actividades": 2,
+          "utilizacion": 86.67941788637023
+        },
+        {
+          "desarrollador": "Patricia Guerrero Soto",
+          "actividades": [
+            {
+              "actividad": "Configuración Inicial DB",
+              "horas": 17.19145213458339
+            }
+          ],
+          "total_horas": 17.19145213458339,
+          "numero_actividades": 1,
+          "utilizacion": 85.95726067291695
+        },
+        {
+          "desarrollador": "Andrés Molina Pérez",
+          "actividades": [
+            {
+              "actividad": "Bug Fixes Frontend",
+              "horas": 12.026193267684183
+            },
+            {
+              "actividad": "Configuración Inicial DB",
+              "horas": 5.041286808237191
+            }
+          ],
+          "total_horas": 17.067480075921374,
+          "numero_actividades": 2,
+          "utilizacion": 85.33740037960686
+        }
+      ]
+    },
+    {
+      "posicion": 2,
+      "fitness_score": 112.44436957962402,
+      "matriz_asignacion": [
+        [
+          12.46040857039906,
+          6.810286398836272,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          8.405708226879874,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          15.838893507649274,
+          0.0,
+          10.051904527289885,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.587241866898214,
+          0.0,
+          0.0,
+          8.208492161077105,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.004396391890737,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.5593862896446318,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          15.893371689274336,
+          15.967931103583517,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.579273786439462,
+          0.0,
+          0.0,
+          0.0,
+          10.31873702454289,
+          0.0,
+          0.0,
+          0.0,
+          10.27199876895549,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          11.456149371202494,
+          11.02642859401039,
+          0.0,
+          11.980378996426484,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.32160136029725,
+          0.0,
+          9.85711551749733,
+          0.0,
+          0.0,
+          0.0,
+          12.46917121629299,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          10.201154788756739,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          20.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          10.573412057805703,
+          11.944791980774745,
+          7.737444993989904,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.8234265516352535,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          15.846427919957305,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          17.19145213458339,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.026193267684183,
+          5.041286808237191,
+          0.0
+        ]
+      ],
+      "es_solucion_actual": false,
+      "generacion_encontrada": 147,
+      "metricas_resumen": {
+        "total_asignaciones": 30,
+        "promedio_utilizacion": 86.21071014139342,
+        "actividades_completamente_cubiertas": 15
+      },
+      "asignaciones_desarrolladores": [
+        {
+          "desarrollador": "Ana García López",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 12.46040857039906
+            },
+            {
+              "actividad": "Dashboard Principal React",
+              "horas": 6.810286398836272
+            },
+            {
+              "actividad": "Base de Datos Analytics",
+              "horas": 8.405708226879874
+            }
+          ],
+          "total_horas": 27.676403196115206,
+          "numero_actividades": 3,
+          "utilizacion": 86.48875998786002
+        },
+        {
+          "desarrollador": "Carlos Martínez Silva",
+          "actividades": [
+            {
+              "actividad": "Dashboard Principal React",
+              "horas": 15.838893507649274
+            },
+            {
+              "actividad": "Microservicio de Pagos",
+              "horas": 10.051904527289885
+            }
+          ],
+          "total_horas": 25.89079803493916,
+          "numero_actividades": 2,
+          "utilizacion": 86.30266011646387
+        },
+        {
+          "desarrollador": "María Rodríguez Cruz",
+          "actividades": [
+            {
+              "actividad": "Sistema de Autenticación",
+              "horas": 8.587241866898214
+            },
+            {
+              "actividad": "API Gateway",
+              "horas": 8.208492161077105
+            },
+            {
+              "actividad": "Automatización DevOps",
+              "horas": 9.004396391890737
+            }
+          ],
+          "total_horas": 25.800130419866058,
+          "numero_actividades": 3,
+          "utilizacion": 86.00043473288686
+        },
+        {
+          "desarrollador": "Luis Torres Vargas",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 2.5593862896446318
+            },
+            {
+              "actividad": "Sistema de Notificaciones",
+              "horas": 15.893371689274336
+            },
+            {
+              "actividad": "Base de Datos Analytics",
+              "horas": 15.967931103583517
+            }
+          ],
+          "total_horas": 34.420689082502484,
+          "numero_actividades": 3,
+          "utilizacion": 86.0517227062562
+        },
+        {
+          "desarrollador": "Elena Jiménez Vega",
+          "actividades": [
+            {
+              "actividad": "Portal de Administración",
+              "horas": 9.579273786439462
+            },
+            {
+              "actividad": "Optimización UI/UX",
+              "horas": 10.31873702454289
+            },
+            {
+              "actividad": "Bug Fixes Frontend",
+              "horas": 10.27199876895549
+            }
+          ],
+          "total_horas": 30.17000957993784,
+          "numero_actividades": 3,
+          "utilizacion": 86.20002737125098
+        },
+        {
+          "desarrollador": "Roberto Sánchez Morales",
+          "actividades": [
+            {
+              "actividad": "Sistema de Autenticación",
+              "horas": 11.456149371202494
+            },
+            {
+              "actividad": "Microservicio de Pagos",
+              "horas": 11.02642859401039
+            },
+            {
+              "actividad": "API Gateway",
+              "horas": 11.980378996426484
+            }
+          ],
+          "total_horas": 34.462956961639364,
+          "numero_actividades": 3,
+          "utilizacion": 86.1573924040984
+        },
+        {
+          "desarrollador": "Sofia Hernández Castro",
+          "actividades": [
+            {
+              "actividad": "Portal de Administración",
+              "horas": 12.32160136029725
+            },
+            {
+              "actividad": "Sistema de Notificaciones",
+              "horas": 9.85711551749733
+            },
+            {
+              "actividad": "Refactoring Código Legacy",
+              "horas": 12.46917121629299
+            }
+          ],
+          "total_horas": 34.64788809408757,
+          "numero_actividades": 3,
+          "utilizacion": 86.61972023521892
+        },
+        {
+          "desarrollador": "Diego Ramírez Vega",
+          "actividades": [
+            {
+              "actividad": "Documentación Técnica",
+              "horas": 10.201154788756739
+            },
+            {
+              "actividad": "Testing E2E",
+              "horas": 20.0
+            }
+          ],
+          "total_horas": 30.20115478875674,
+          "numero_actividades": 2,
+          "utilizacion": 86.2890136821621
+        },
+        {
+          "desarrollador": "Camila López Torres",
+          "actividades": [
+            {
+              "actividad": "Optimización UI/UX",
+              "horas": 10.573412057805703
+            },
+            {
+              "actividad": "Documentación Técnica",
+              "horas": 11.944791980774745
+            },
+            {
+              "actividad": "Refactoring Código Legacy",
+              "horas": 7.737444993989904
+            }
+          ],
+          "total_horas": 30.255649032570354,
+          "numero_actividades": 3,
+          "utilizacion": 86.44471152162959
+        },
+        {
+          "desarrollador": "Fernando Ruiz Delgado",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 5.8234265516352535
+            },
+            {
+              "actividad": "Automatización DevOps",
+              "horas": 15.846427919957305
+            }
+          ],
+          "total_horas": 21.669854471592558,
+          "numero_actividades": 2,
+          "utilizacion": 86.67941788637023
+        },
+        {
+          "desarrollador": "Patricia Guerrero Soto",
+          "actividades": [
+            {
+              "actividad": "Configuración Inicial DB",
+              "horas": 17.19145213458339
+            }
+          ],
+          "total_horas": 17.19145213458339,
+          "numero_actividades": 1,
+          "utilizacion": 85.95726067291695
+        },
+        {
+          "desarrollador": "Andrés Molina Pérez",
+          "actividades": [
+            {
+              "actividad": "Bug Fixes Frontend",
+              "horas": 12.026193267684183
+            },
+            {
+              "actividad": "Configuración Inicial DB",
+              "horas": 5.041286808237191
+            }
+          ],
+          "total_horas": 17.067480075921374,
+          "numero_actividades": 2,
+          "utilizacion": 85.33740037960686
+        }
+      ]
+    },
+    {
+      "posicion": 3,
+      "fitness_score": 112.4416183595923,
+      "matriz_asignacion": [
+        [
+          12.46040857039906,
+          6.810286398836272,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          8.405708226879874,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          15.838893507649274,
+          0.0,
+          10.051904527289885,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          8.587241866898214,
+          0.0,
+          0.0,
+          8.208492161077105,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.004396391890737,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.5593862896446318,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          15.893371689274336,
+          15.967931103583517,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          9.579273786439462,
+          0.0,
+          0.0,
+          0.0,
+          10.31873702454289,
+          0.0,
+          0.0,
+          0.0,
+          10.27199876895549,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          11.456149371202494,
+          11.02642859401039,
+          0.0,
+          11.980378996426484,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.32160136029725,
+          0.0,
+          9.85711551749733,
+          0.0,
+          0.0,
+          0.0,
+          12.46917121629299,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          10.201154788756739,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          20.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          10.573412057805703,
+          11.794393559559406,
+          7.737444993989904,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          5.8234265516352535,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          15.846427919957305,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          17.19145213458339,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          12.026193267684183,
+          5.041286808237191,
+          0.0
+        ]
+      ],
+      "es_solucion_actual": false,
+      "generacion_encontrada": 132,
+      "metricas_resumen": {
+        "total_asignaciones": 30,
+        "promedio_utilizacion": 86.174900993485,
+        "actividades_completamente_cubiertas": 15
+      },
+      "asignaciones_desarrolladores": [
+        {
+          "desarrollador": "Ana García López",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 12.46040857039906
+            },
+            {
+              "actividad": "Dashboard Principal React",
+              "horas": 6.810286398836272
+            },
+            {
+              "actividad": "Base de Datos Analytics",
+              "horas": 8.405708226879874
+            }
+          ],
+          "total_horas": 27.676403196115206,
+          "numero_actividades": 3,
+          "utilizacion": 86.48875998786002
+        },
+        {
+          "desarrollador": "Carlos Martínez Silva",
+          "actividades": [
+            {
+              "actividad": "Dashboard Principal React",
+              "horas": 15.838893507649274
+            },
+            {
+              "actividad": "Microservicio de Pagos",
+              "horas": 10.051904527289885
+            }
+          ],
+          "total_horas": 25.89079803493916,
+          "numero_actividades": 2,
+          "utilizacion": 86.30266011646387
+        },
+        {
+          "desarrollador": "María Rodríguez Cruz",
+          "actividades": [
+            {
+              "actividad": "Sistema de Autenticación",
+              "horas": 8.587241866898214
+            },
+            {
+              "actividad": "API Gateway",
+              "horas": 8.208492161077105
+            },
+            {
+              "actividad": "Automatización DevOps",
+              "horas": 9.004396391890737
+            }
+          ],
+          "total_horas": 25.800130419866058,
+          "numero_actividades": 3,
+          "utilizacion": 86.00043473288686
+        },
+        {
+          "desarrollador": "Luis Torres Vargas",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 2.5593862896446318
+            },
+            {
+              "actividad": "Sistema de Notificaciones",
+              "horas": 15.893371689274336
+            },
+            {
+              "actividad": "Base de Datos Analytics",
+              "horas": 15.967931103583517
+            }
+          ],
+          "total_horas": 34.420689082502484,
+          "numero_actividades": 3,
+          "utilizacion": 86.0517227062562
+        },
+        {
+          "desarrollador": "Elena Jiménez Vega",
+          "actividades": [
+            {
+              "actividad": "Portal de Administración",
+              "horas": 9.579273786439462
+            },
+            {
+              "actividad": "Optimización UI/UX",
+              "horas": 10.31873702454289
+            },
+            {
+              "actividad": "Bug Fixes Frontend",
+              "horas": 10.27199876895549
+            }
+          ],
+          "total_horas": 30.17000957993784,
+          "numero_actividades": 3,
+          "utilizacion": 86.20002737125098
+        },
+        {
+          "desarrollador": "Roberto Sánchez Morales",
+          "actividades": [
+            {
+              "actividad": "Sistema de Autenticación",
+              "horas": 11.456149371202494
+            },
+            {
+              "actividad": "Microservicio de Pagos",
+              "horas": 11.02642859401039
+            },
+            {
+              "actividad": "API Gateway",
+              "horas": 11.980378996426484
+            }
+          ],
+          "total_horas": 34.462956961639364,
+          "numero_actividades": 3,
+          "utilizacion": 86.1573924040984
+        },
+        {
+          "desarrollador": "Sofia Hernández Castro",
+          "actividades": [
+            {
+              "actividad": "Portal de Administración",
+              "horas": 12.32160136029725
+            },
+            {
+              "actividad": "Sistema de Notificaciones",
+              "horas": 9.85711551749733
+            },
+            {
+              "actividad": "Refactoring Código Legacy",
+              "horas": 12.46917121629299
+            }
+          ],
+          "total_horas": 34.64788809408757,
+          "numero_actividades": 3,
+          "utilizacion": 86.61972023521892
+        },
+        {
+          "desarrollador": "Diego Ramírez Vega",
+          "actividades": [
+            {
+              "actividad": "Documentación Técnica",
+              "horas": 10.201154788756739
+            },
+            {
+              "actividad": "Testing E2E",
+              "horas": 20.0
+            }
+          ],
+          "total_horas": 30.20115478875674,
+          "numero_actividades": 2,
+          "utilizacion": 86.2890136821621
+        },
+        {
+          "desarrollador": "Camila López Torres",
+          "actividades": [
+            {
+              "actividad": "Optimización UI/UX",
+              "horas": 10.573412057805703
+            },
+            {
+              "actividad": "Documentación Técnica",
+              "horas": 11.794393559559406
+            },
+            {
+              "actividad": "Refactoring Código Legacy",
+              "horas": 7.737444993989904
+            }
+          ],
+          "total_horas": 30.10525061135501,
+          "numero_actividades": 3,
+          "utilizacion": 86.0150017467286
+        },
+        {
+          "desarrollador": "Fernando Ruiz Delgado",
+          "actividades": [
+            {
+              "actividad": "API Core del Sistema",
+              "horas": 5.8234265516352535
+            },
+            {
+              "actividad": "Automatización DevOps",
+              "horas": 15.846427919957305
+            }
+          ],
+          "total_horas": 21.669854471592558,
+          "numero_actividades": 2,
+          "utilizacion": 86.67941788637023
+        },
+        {
+          "desarrollador": "Patricia Guerrero Soto",
+          "actividades": [
+            {
+              "actividad": "Configuración Inicial DB",
+              "horas": 17.19145213458339
+            }
+          ],
+          "total_horas": 17.19145213458339,
+          "numero_actividades": 1,
+          "utilizacion": 85.95726067291695
+        },
+        {
+          "desarrollador": "Andrés Molina Pérez",
+          "actividades": [
+            {
+              "actividad": "Bug Fixes Frontend",
+              "horas": 12.026193267684183
+            },
+            {
+              "actividad": "Configuración Inicial DB",
+              "horas": 5.041286808237191
+            }
+          ],
+          "total_horas": 17.067480075921374,
+          "numero_actividades": 2,
+          "utilizacion": 85.33740037960686
+        }
+      ]
+    }
+  ],
+  "validacion_metricas_exito": {
+    "fitness_score_aprobado": "True",
+    "balance_carga_aprobado": true,
+    "cobertura_completa": true,
+    "convergencia_eficiente": false,
+    "prioridades_atendidas": true,
+    "compatibilidad_promedio_alta": "True",
+    "anti_fragmentacion_aprobado": true,
+    "limite_actividades_por_dev_respetado": true,
+    "limite_desarrolladores_por_act_respetado": true
+  },
+  "historial_evolucion": [
+    82.01467600748612,
+    82.01467600748612,
+    83.14739264239417,
+    87.30618622930915,
+    88.94726372029474,
+    88.94726372029474,
+    89.28798047064633,
+    89.28798047064633,
+    89.53704139723246,
+    90.45630713554458,
+    91.02514875447436,
+    94.16783989705633,
+    94.383835187083,
+    94.383835187083,
+    94.567535070812,
+    94.567535070812,
+    95.6241134033102,
+    95.6241134033102,
+    95.6241134033102,
+    95.6241134033102,
+    95.6241134033102,
+    97.27625930256308,
+    97.27625930256308,
+    97.27625930256308,
+    97.32725044632132,
+    99.92806967457174,
+    99.92806967457174,
+    100.5894996243174,
+    100.5894996243174,
+    100.5894996243174,
+    100.5894996243174,
+    100.5894996243174,
+    100.5894996243174,
+    100.5894996243174,
+    101.14582762131393,
+    101.14582762131393,
+    101.14582762131393,
+    101.14582762131393,
+    101.23698956382935,
+    101.23698956382935,
+    101.23698956382935,
+    101.25516037363234,
+    102.05470244268189,
+    102.05470244268189,
+    102.34648524001497,
+    104.50067650364707,
+    104.50067650364707,
+    105.73617682918679,
+    105.8611712293591,
+    105.8611712293591,
+    106.50817840009739,
+    106.50817840009739,
+    107.11582178036561,
+    107.19346505487435,
+    107.25728588055709,
+    107.25728588055709,
+    107.25728588055709,
+    107.46477023338608,
+    107.46477023338608,
+    107.46477023338608,
+    107.47585083920978,
+    107.51858980562805,
+    107.62711612211643,
+    107.72533559413343,
+    107.72533559413343,
+    109.8867354633413,
+    109.8867354633413,
+    110.26558824217649,
+    110.26558824217649,
+    110.36419034074798,
+    110.39807266986475,
+    110.45449229799426,
+    110.79023456016068,
+    110.90134508741744,
+    110.90134508741744,
+    110.91077087762658,
+    110.95158482510597,
+    110.98246091116208,
+    111.03889472230799,
+    111.11645507245139,
+    111.11645507245139,
+    111.17763566283398,
+    111.17763566283398,
+    111.23127902065069,
+    111.23127902065069,
+    111.25358917448544,
+    111.25358917448544,
+    111.37552338579067,
+    111.3771613640057,
+    111.55655742591306,
+    111.55655742591306,
+    111.55655742591306,
+    111.57190460429443,
+    111.57190460429443,
+    111.57864156825693,
+    111.62233228123112,
+    111.6614054952615,
+    111.67692707804446,
+    111.70936206946377,
+    111.70954226900076,
+    111.73298707514286,
+    111.73298707514286,
+    111.73298707514286,
+    111.81815610824538,
+    111.81815610824538,
+    111.82735667205328,
+    111.88223670074176,
+    111.9165634119055,
+    112.03727275731356,
+    112.12772024250273,
+    112.15341907332564,
+    112.15341907332564,
+    112.15341907332564,
+    112.17892719393964,
+    112.18014765091246,
+    112.22067250917418,
+    112.2380694118773,
+    112.25105904168866,
+    112.27719035111411,
+    112.27719035111411,
+    112.27719035111411,
+    112.31090100581567,
+    112.31932989528397,
+    112.31932989528397,
+    112.35349707542197,
+    112.35349707542197,
+    112.38004718852154,
+    112.41265677074807,
+    112.41265677074807,
+    112.41265677074807,
+    112.41265677074807,
+    112.41265677074807,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.4416183595923,
+    112.44436957962402,
+    112.44436957962402,
+    112.44436957962402,
+    112.44436957962402,
+    112.44436957962402,
+    112.44436957962402,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153,
+    112.44523010847153
+  ],
+  "analisis_prioridades": {
+    "prioridad_1": {
+      "total_actividades": 4,
+      "cobertura_promedio": 107.21066437385723,
+      "actividades_bien_cubiertas": 4,
+      "actividades_con_deficit": 0,
+      "deficit_total_horas": 0
+    },
+    "prioridad_2": {
+      "total_actividades": 7,
+      "cobertura_promedio": 111.18784198871315,
+      "actividades_bien_cubiertas": 7,
+      "actividades_con_deficit": 0,
+      "deficit_total_horas": 0
+    },
+    "prioridad_3": {
+      "total_actividades": 4,
+      "cobertura_promedio": 110.11942046751378,
+      "actividades_bien_cubiertas": 4,
+      "actividades_con_deficit": 0,
+      "deficit_total_horas": 0
+    }
+  },
+  "analisis_fragmentacion": {
+    "desarrolladores_optimizados": 5,
+    "desarrolladores_con_fragmentacion": 0,
+    "asignaciones_pequenas": 0,
+    "promedio_actividades_por_dev": 2.5,
+    "promedio_horas_por_asignacion": 10.984234888576507,
+    "actividades_con_muchos_desarrolladores": 0,
+    "actividades_optimizadas": 14,
+    "promedio_desarrolladores_por_actividad": 2.0,
+    "actividades_con_participacion_marginal": 0,
+    "total_colaboraciones": 30,
+    "distribucion_ideal": 100.0,
+    "max_actividades_por_dev": 3,
+    "max_desarrolladores_por_act": 3,
+    "horas_promedio_minimo": 4.0
+  },
+  "parametros_algoritmo": {
+    "tamano_poblacion": 100,
+    "max_generaciones": 200,
+    "tasa_cruzamiento": 0.7,
+    "tasa_mutacion": 0.15,
+    "criterio_convergencia": 30,
+    "umbral_minimo_horas": 2.0,
+    "max_actividades_por_dev": 3,
+    "max_desarrolladores_por_act": 3,
+    "horas_promedio_minimo": 4.0
+  },
+  "status": "success",
+  "message": "Optimización ejecutada correctamente con objetivo anti-fragmentación MEJORADO"
+}
